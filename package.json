@@ -1,0 +1,29 @@
+{
+  "name": "qa-online-shop",
+  "version": "1.0.0",
+  "description": "this assignment is to write automated test cases for an online shop to test the core functionality of the site.",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "http:"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/dotenv": "^6.1.1",
+    "@types/node": "^24.10.1"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  },
+  "scripts": {
+   "test": "npx playwright test",
+   "test:ui": "npx playwright test --ui",
+   "test:byTag": "npx playwright test --grep",
+   "test:headed": "npx playwright test --headed",
+   "show-report": "npx playwright show-report" 
+  }
+}
